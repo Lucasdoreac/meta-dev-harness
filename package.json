@@ -1,0 +1,14 @@
+{
+  "name": "meta-dev-harness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Harness de estudo para APIs oficiais da Meta",
+  "type": "module",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "doctor": "node --env-file=.env scripts/doctor.mjs",
+    "smoke:graph": "node --env-file=.env scripts/graph-smoke.mjs"
+  }
+}
