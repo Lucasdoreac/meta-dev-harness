@@ -15,6 +15,7 @@
 - Solicite somente as permissões mínimas. Explique qual dado cada permissão permite acessar.
 - Não extraia dados de contas, seguidores, contatos ou conversas fora do uso autorizado e documentado pelas APIs oficiais.
 - Não sugira scraping de interfaces, endpoints privados, engenharia reversa ou formas de contornar limites/revisão.
+- Para o Meta Social Technologies MCP, comece pelo escopo Read. Manage pode alterar inscrições de webhook e enviar payloads a callbacks reais; ferramentas de ciclo de vida podem criar apps e adicionar casos de uso. Consulte a documentação oficial e avalie cada efeito antes de conectar ou agir.
 
 ## Implementação
 
