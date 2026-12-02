@@ -5,7 +5,7 @@ Objetivo: construir competência prática que possa ser explicada, reproduzida e
 ## Etapa 1 — Fundamentos e apps
 
 - Entender apps, casos de uso, proprietários, funções de desenvolvedor/testador e modos.
-- Mapear o fluxo de login, tokens, permissões e acesso avançado.
+- Mapear login, tokens, permissões e requisitos de acesso/revisão.
 - Entregável: diagrama do ciclo de vida de um app e uma tabela que associe cada permissão ao dado e ação permitidos.
 - Fonte: [criação de app](https://developers.facebook.com/documentation/development/create-an-app), [modos do app](https://developers.facebook.com/documentation/development/build-and-test/app-modes).
 
@@ -18,30 +18,31 @@ Objetivo: construir competência prática que possa ser explicada, reproduzida e
 
 ## Etapa 3 — WhatsApp Business Platform
 
-- Percorrer configuração de app/número de teste, envio de mensagem de teste e recebimento por webhook, sempre para destinatários de teste autorizados.
-- Estudar templates, janela de atendimento, falhas, retries e idempotência antes de desenhar um fluxo real.
+- Percorrer a configuração de app e número de teste, webhooks e fluxo de mensagens para destinatários de teste autorizados.
+- Estudar templates, janelas de atendimento, falhas, retries e idempotência antes de desenhar um fluxo real.
 - Entregável: integração mínima com mock local de webhook e sequência de setup reproduzível.
-- Fonte: [plataforma](https://developers.facebook.com/documentation/business-messaging/whatsapp/overview/).
+- Fontes: [primeiros passos](https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started.md), [webhooks](https://developers.facebook.com/documentation/business-messaging/whatsapp/webhooks/overview.md).
 
 ## Etapa 4 — Instagram Platform e Messaging
 
-- Distinguir Instagram Login e fluxos com Facebook Login/Página, requisitos de conta, permissões e host/API de cada um.
-- Começar com leitura de perfil e mídia autorizados; depois estudar publicação e mensagens em fluxos de teste, respeitando permissões e políticas.
+- Comparar os fluxos oficiais publicados (Unified Login, Instagram Login e Facebook Login), requisitos de conta, permissões e host de cada API.
+- Escolher um fluxo e documentá-lo antes de implementar; não combinar tokens, endpoints ou permissões de fluxos diferentes.
+- Começar com leitura autorizada. Estudar publicação e mensagens depois de revisar requisitos, políticas e modo de teste.
 - Entregável: matriz dos fluxos de login e um exemplo compatível com um único fluxo escolhido.
-- Fontes: [Instagram Platform](https://developers.facebook.com/documentation/instagram-platform), [Instagram Messaging](https://developers.facebook.com/documentation/business-messaging/instagram-messaging).
+- Fontes: [Instagram Platform](https://developers.facebook.com/documentation/instagram-platform/overview.md), [índice oficial](https://developers.facebook.com/documentation/instagram-platform/llms.txt).
 
 ## Etapa 5 — Webhooks e operação
 
 - Validar assinatura conforme os exemplos oficiais, responder rápido, processar eventos de modo idempotente e tolerar repetição/atraso.
 - Planejar logs sem tokens nem conteúdo privado, monitoramento, limites, retries e rotação de segredos.
 - Entregável: receptor de webhook testável com fixtures sintéticas e notas de observabilidade.
-- Fonte: [Webhooks da Meta](https://developers.facebook.com/docs/graph-api/webhooks/).
+- Fontes: [Webhooks da Meta](https://developers.facebook.com/docs/graph-api/webhooks/), [webhooks WhatsApp](https://developers.facebook.com/documentation/business-messaging/whatsapp/webhooks/overview.md).
 
 ## Etapa 6 — MCP oficial e ferramentas para agentes
 
-- Ler o guia oficial do Meta Social Technologies MCP e listar ferramentas disponíveis, escopos e efeitos.
-- Separar leitura de escrita, exigir revisão humana para operações que enviem conteúdo ou alterem ativos e usar app de teste.
-- Entregável: inventário de capacidades e procedimento de uso com princípio do menor privilégio.
+- Ler a documentação do Meta Social Technologies MCP, distinguir Read de Manage e mapear o efeito de cada ferramenta antes de conectar.
+- Para aprender, começar com leitura; use app de teste. Não configure inscrição, envie evento ao callback real nem adicione caso de uso sem objetivo explícito.
+- Entregável: inventário de ferramentas e escopos, incluindo riscos e procedimento de revisão.
 - Fonte: [Meta Social Technologies MCP](https://developers.facebook.com/documentation/mcp/devtools-mcp).
 
 ## Critério de conclusão
