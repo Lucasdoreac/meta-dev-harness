@@ -1,0 +1,22 @@
+{
+  "plugins": [
+    {
+      "id": "meta-social-technologies",
+      "name": "Meta Social Technologies MCP",
+      "status": "optional",
+      "transport": "streamable-http",
+      "endpoint": "https://mcp.facebook.com/devtools",
+      "documented_clients": ["Codex CLI", "Codex app"],
+      "default_access": "Read",
+      "required_local_secrets": [],
+      "official_setup_docs": "https://developers.facebook.com/documentation/mcp/connect-an-mcp-client",
+      "official_server_docs": "https://developers.facebook.com/documentation/mcp/devtools-mcp",
+      "notes": [
+        "Do not connect automatically; OAuth consent is a user action.",
+        "Read is the starting scope; Manage permits write actions.",
+        "Business Portfolio tools can require the optional business_management scope.",
+        "The server is documented as beta; re-check supported clients and tools."
+      ]
+    }
+  ]
+}
