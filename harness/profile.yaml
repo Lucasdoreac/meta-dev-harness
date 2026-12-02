@@ -1,0 +1,33 @@
+name: meta-dev-harness
+version: 0.2.0
+language: pt-BR
+purpose: "Assistente de estudo e desenvolvimento para integrações oficiais da Meta"
+reference:
+  project: "https://github.com/google-research/harness2"
+  adaptation: "file-based; no Google Harness² runtime or benchmark dependency"
+components:
+  system_prompt: harness/components/system-prompt.md
+  guardrails: harness/components/guardrails.md
+  memory: harness/memory/lessons.md
+  tool_guidance: harness/components/tool-guidance.md
+  subagents:
+    - harness/subagents/official-docs-researcher.md
+    - harness/subagents/api-implementer.md
+    - harness/subagents/security-reviewer.md
+  skills:
+    - harness/skills/meta-docs-research/SKILL.md
+    - harness/skills/meta-whatsapp/SKILL.md
+    - harness/skills/meta-instagram/SKILL.md
+  scripts:
+    - scripts/doctor.mjs
+    - scripts/graph-smoke.mjs
+  plugins: harness/plugins.json
+evaluation:
+  cases: harness/evals/cases.jsonl
+  rubric: harness/evals/rubric.md
+  method: "manual propose-probe-compare-compose; save evidence-backed lessons only"
+default_policy:
+  official_sources_only: true
+  default_api_actions: read
+  default_mcp_scope: Read
+  allow_external_writes_without_explicit_request: false
